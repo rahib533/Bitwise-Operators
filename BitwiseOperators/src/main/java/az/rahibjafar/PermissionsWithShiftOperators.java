@@ -20,6 +20,10 @@ public class PermissionsWithShiftOperators {
         mask &= ~perm;
     }
 
+    public void toggle(int perm) {
+        mask ^= perm;
+    }
+
     public boolean has(int perm) {
         return (mask & perm) != 0;
     }
