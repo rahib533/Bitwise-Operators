@@ -2,26 +2,13 @@ package az.rahibjafar;
 
 public class Main {
     public static void main(String[] args) {
-        Permissions permissions = new Permissions(Permissions.READ);
+        int ip = IpUtil.pack(192, 168, 1, 10);
+        System.out.println("Packed int: " + ip);
+        System.out.println("IP string:  " + IpUtil.toString(ip));
+        int hashCode = 123;
+        int length = 16;
+        int index = hashCode & (length - 1);
 
-        permissions.add(Permissions.WRITE);
-
-        System.out.println(permissions.has(Permissions.READ));
-        System.out.println(permissions.has(Permissions.DELETE));
-
-        permissions.remove(Permissions.READ);
-
-        System.out.println(permissions.has(Permissions.READ));
-        System.out.println(permissions.has(Permissions.DELETE));
-
-        System.out.println(PermissionsWithShiftOperators.class.getName());
-
-        PermissionsWithShiftOperators permissionsWithShiftOperators = new PermissionsWithShiftOperators(Permissions.READ);
-        permissionsWithShiftOperators.add(Permissions.WRITE);
-        System.out.println(permissionsWithShiftOperators.has(Permissions.READ));
-        System.out.println(permissionsWithShiftOperators.has(Permissions.DELETE));
-        permissionsWithShiftOperators.remove(Permissions.READ);
-        System.out.println(permissionsWithShiftOperators.has(Permissions.READ));
-        System.out.println(permissionsWithShiftOperators.has(Permissions.DELETE));
+        System.out.println(index); // 11
     }
 }

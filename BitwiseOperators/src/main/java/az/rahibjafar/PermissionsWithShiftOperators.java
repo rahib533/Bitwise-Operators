@@ -3,7 +3,7 @@ package az.rahibjafar;
 public class PermissionsWithShiftOperators {
     public static final int READ   = 1 << 0;
     public static final int WRITE  = 1 << 1;
-    public static final int DELETE = 1 << 2 ;
+    public static final int DELETE = 1 << 2;
     public static final int EXEC   = 1 << 3;
 
     private int mask;
